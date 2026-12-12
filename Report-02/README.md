@@ -21,4 +21,8 @@ flowchart LR
 
 The report compares the Darlington current ratio with the approximate product of individual transistor gains (about 10,792). The pair demonstrates substantial current amplification, with the combined base-emitter drop equal to the sum of both junction drops.
 
+## Original laboratory documentation
+
+[View the laboratory report (PDF)](Lab-Report.pdf) for circuit schematics, simulation plots and experimental analysis.
+
 [Back to portfolio](../README.md)
