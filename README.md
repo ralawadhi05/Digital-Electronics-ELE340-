@@ -81,8 +81,8 @@ The mixed-signal work connects binary-weighted voltage conversion, threshold det
 
 ## Repository organization
 
-Each report folder contains a focused technical summary, explanatory diagrams and relevant reported results. Diagrams are conceptual illustrations; values are taken from the supplied laboratory reports, not from a new simulation run.
+Each report folder brings together a technical summary, explanatory diagrams, reported results and its laboratory PDF. Diagrams are conceptual illustrations; values are taken from the supplied laboratory reports, not from a new simulation run.
 
 ## Academic context
 
-Rouda Alawadhi — Computer Engineering, American University of Sharjah. Laboratory work completed with Mariam Al Nuaimi. This portfolio summarizes the five supplied reports; original assessment sheets, student identifiers and unredacted screenshots are kept private.
+Rouda Alawadhi — Computer Engineering, American University of Sharjah. Laboratory work completed with Mariam Al Nuaimi. Five laboratory investigations demonstrate transistor-level reasoning, mixed-signal design and quantitative circuit analysis.
