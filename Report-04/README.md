@@ -50,4 +50,8 @@ flowchart LR
 
 All tests use C = 100 nF and R2 = 1.1 kΩ. Increasing R1 reduces the feedback fraction and raises the predicted frequency; increasing the timing resistance lowers it.
 
+## Original laboratory documentation
+
+[View the laboratory report (PDF)](Lab-Report.pdf) for circuit schematics, simulation plots and experimental analysis.
+
 [Back to portfolio](../README.md)
