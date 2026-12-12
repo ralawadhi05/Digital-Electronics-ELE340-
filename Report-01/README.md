@@ -27,4 +27,8 @@ The inverting amplifier follows the resistor-ratio gain law, while the noninvert
 
 The practical integrator uses a parallel feedback resistor to provide a DC feedback path. Its input resistance and capacitance give an RC time constant of 0.705 ms.
 
+## Original laboratory documentation
+
+[View the laboratory report (PDF)](Lab-Report.pdf) for circuit schematics, simulation plots and experimental analysis.
+
 [Back to portfolio](../README.md)
