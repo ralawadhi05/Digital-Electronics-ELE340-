@@ -26,4 +26,8 @@ flowchart LR
 
 The recorded output demonstrates inversion with nonideal output voltage levels, illustrating the difference between ideal logic states and transistor-level circuit behavior.
 
+## Original laboratory documentation
+
+[View the laboratory report (PDF)](Lab-Report.pdf) for circuit schematics, simulation plots and experimental analysis.
+
 [Back to portfolio](../README.md)
