@@ -28,4 +28,8 @@ The reported DC simulations produce the following logical outputs.
 
 NOR uses series PMOS and parallel NMOS devices; NAND uses parallel PMOS and series NMOS devices. An inverter following NOR or NAND produces OR or AND respectively.
 
+## Original laboratory documentation
+
+[View the laboratory report (PDF)](Lab-Report.pdf) for circuit schematics, simulation plots and experimental analysis.
+
 [Back to portfolio](../README.md)
